@@ -1,0 +1,29 @@
+# TAB-SIRFAL
+
+Aplikasi tabungan siswa & guru madrasah.
+
+- **Bendahara**: mencatat setoran dan penarikan (dengan persen potongan), mencetak slip ber-QR, menyerahkan rekap kas ke Kepala Madrasah.
+- **Kepala Madrasah**: menerima atau menolak penyerahan kas, melihat laporan dan grafik.
+- **Wali murid & guru**: melihat saldo dan buku tabungan sendiri (masuk dengan NIS/NIP + PIN).
+
+## Teknologi
+
+- Frontend: HTML, CSS, JavaScript murni, dihosting di GitHub Pages.
+- Backend: Google Apps Script (REST API) + Google Sheets sebagai database.
+
+## Struktur
+
+```
+index.html
+css/style.css
+js/config.js      ← alamat server (https://script.google.com/macros/s/AKfycbzeGWTKHDoQWsbqHJE71eGzA4A_wmj6ZTIrxOOOub2iY7LpaNoYJmo2CKM6tqUYdHX9Bg/exec)
+js/api.js, ui.js, app.js, pages-staf.js, pages-lain.js
+```
+
+## Pembaruan
+
+```bash
+git add .
+git commit -m "Deskripsi perubahan"
+git push
+```
